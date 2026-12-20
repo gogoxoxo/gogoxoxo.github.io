@@ -1,0 +1,21 @@
+{
+  "games": [
+    {
+      "id": "com.gogoandxoxo.yarnescape",
+      "name": "Arrow Puzzle: Gogo & Xoxo",
+      "about": "Pull the yarn, solve the tangle!"
+    },
+    {
+      "id": "com.gogoandxoxo.bubblepop",
+      "name": "Bubble Shooter: Gogo & Xoxo",
+      "about": "Shoot, match and catch with two kittens!",
+      "soon": true
+    },
+    {
+      "id": "com.gogoandxoxo.kittysort",
+      "name": "Kitty Sort: Gogo & Xoxo",
+      "about": "Tidy the shop with two kittens!",
+      "soon": true
+    }
+  ]
+}
