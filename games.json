@@ -7,6 +7,12 @@
       "icon": "https://gogoxoxo.github.io/icons/arrow-puzzle.png"
     },
     {
+      "id": "com.gogoandxoxo.catsudoku",
+      "name": "Cat Sudoku: Gogo & Xoxo",
+      "about": "Find where the two kittens nap!",
+      "icon": "https://gogoxoxo.github.io/icons/cat-sudoku.png"
+    },
+    {
       "id": "com.gogoandxoxo.bubblepop",
       "name": "Bubble Shooter: Gogo & Xoxo",
       "about": "Shoot, match and catch with two kittens!",
